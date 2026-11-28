@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T11:40:32+08:00",
+  "generatedAt": "2026-11-29T06:25:57+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -102,6 +102,23 @@
       "pushedAtRaw": "2018-01-02T05:21:39Z"
     },
     {
+      "name": "codearts2api",
+      "url": "https://github.com/zhuweiyou/codearts2api",
+      "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
+      "language": "TypeScript",
+      "stars": 74,
+      "forks": 27,
+      "topics": [
+        "dsh-providers-hub",
+        "free-model",
+        "openai-gateway"
+      ],
+      "archived": false,
+      "updatedAt": "2026-11-28",
+      "pushedAt": "2026-11-28",
+      "pushedAtRaw": "2026-11-28T07:32:51Z"
+    },
+    {
       "name": "yiyan-api",
       "url": "https://github.com/zhuweiyou/yiyan-api",
       "description": "封装百度文心一言网页版 API",
@@ -119,23 +136,6 @@
       "updatedAt": "2026-10-20",
       "pushedAt": "2023-09-11",
       "pushedAtRaw": "2023-09-11T01:46:32Z"
-    },
-    {
-      "name": "codearts2api",
-      "url": "https://github.com/zhuweiyou/codearts2api",
-      "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
-      "language": "TypeScript",
-      "stars": 71,
-      "forks": 26,
-      "topics": [
-        "dsh-providers-hub",
-        "free-model",
-        "openai-gateway"
-      ],
-      "archived": false,
-      "updatedAt": "2026-11-27",
-      "pushedAt": "2026-11-27",
-      "pushedAtRaw": "2026-11-27T08:05:40Z"
     },
     {
       "name": "vite-plugin-minify",
@@ -346,7 +346,7 @@
       "description": "微信 4.2.0.53 的消息收发库，提供桌面程序和 Rust 依赖两种使用方式",
       "language": "Rust",
       "stars": 0,
-      "forks": 0,
+      "forks": 1,
       "topics": [
         "wechat-bot",
         "wechat-hook"
