@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T06:35:00+08:00",
+  "generatedAt": "2026-12-01T14:35:06+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
     "bio": "Developer",
-    "followers": 293,
-    "publicRepos": 37
+    "followers": 294,
+    "publicRepos": 39
   },
   "repos": [
     {
@@ -13,7 +13,7 @@
       "url": "https://github.com/zhuweiyou/weixin-game-helper",
       "description": "微信小游戏辅助合集（加减大师、包你懂我、大家来找茬腾讯版、头脑王者、好友画我、悦动音符、我最在行、星途WeGoing、猜画小歌、知乎答题王、腾讯中国象棋、跳一跳、题多多黄金版）",
       "language": "JavaScript",
-      "stars": 1393,
+      "stars": 1392,
       "forks": 388,
       "topics": [
         "anyproxy",
@@ -30,7 +30,7 @@
         "weixin"
       ],
       "archived": true,
-      "updatedAt": "2026-11-29",
+      "updatedAt": "2026-11-30",
       "pushedAt": "2023-06-21",
       "pushedAtRaw": "2023-06-21T07:07:46Z"
     },
@@ -106,17 +106,17 @@
       "url": "https://github.com/zhuweiyou/codearts2api",
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
-      "stars": 75,
-      "forks": 27,
+      "stars": 76,
+      "forks": 28,
       "topics": [
         "dsh-providers-hub",
         "free-model",
         "openai-gateway"
       ],
       "archived": false,
-      "updatedAt": "2026-11-29",
-      "pushedAt": "2026-11-29",
-      "pushedAtRaw": "2026-11-29T07:07:38Z"
+      "updatedAt": "2026-11-30",
+      "pushedAt": "2026-12-01",
+      "pushedAtRaw": "2026-12-01T06:17:10Z"
     },
     {
       "name": "yiyan-api",
@@ -161,7 +161,7 @@
       "description": "OpenCode 免费模型的 OpenAI 兼容代理，纯 Go 实现，支持 SSE 流式，可部署到 Vercel、Docker 或本地。",
       "language": "Go",
       "stars": 37,
-      "forks": 67,
+      "forks": 66,
       "topics": [
         "openai",
         "opencode",
@@ -272,6 +272,22 @@
       "pushedAtRaw": "2023-08-08T01:53:51Z"
     },
     {
+      "name": "wxmsg",
+      "url": "https://github.com/zhuweiyou/wxmsg",
+      "description": "微信 4.2.0.53 的消息收发库，提供桌面程序和 Rust 依赖两种使用方式",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 1,
+      "topics": [
+        "wechat-bot",
+        "wechat-hook"
+      ],
+      "archived": false,
+      "updatedAt": "2026-11-30",
+      "pushedAt": "2026-11-30",
+      "pushedAtRaw": "2026-11-30T07:05:41Z"
+    },
+    {
       "name": "wxreport",
       "url": "https://github.com/zhuweiyou/wxreport",
       "description": "微信群 24h 话题报告",
@@ -328,6 +344,22 @@
       "pushedAtRaw": "2026-10-18T04:35:11Z"
     },
     {
+      "name": "ocproxy",
+      "url": "https://github.com/zhuweiyou/ocproxy",
+      "description": "ocproxy 是一个独立的 OpenCode 兼容网关：它把多个 Clash 订阅里的节点合并成一个节点池，做健康检查和 fill-first / round-robin 选路，然后把 OpenAI / Anthropic 请求交给 opencode2api 的网关实现处理。",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "openai-proxy",
+        "opencode2api"
+      ],
+      "archived": false,
+      "updatedAt": "2026-12-01",
+      "pushedAt": "2026-12-01",
+      "pushedAtRaw": "2026-12-01T02:57:03Z"
+    },
+    {
       "name": "dsh-commands",
       "url": "https://github.com/zhuweiyou/dsh-commands",
       "description": "面向 DSH 的文件系统斜杠命令发现插件",
@@ -339,22 +371,6 @@
       "updatedAt": "2026-11-28",
       "pushedAt": "2026-11-28",
       "pushedAtRaw": "2026-11-28T02:17:34Z"
-    },
-    {
-      "name": "wxmsg",
-      "url": "https://github.com/zhuweiyou/wxmsg",
-      "description": "微信 4.2.0.53 的消息收发库，提供桌面程序和 Rust 依赖两种使用方式",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 1,
-      "topics": [
-        "wechat-bot",
-        "wechat-hook"
-      ],
-      "archived": false,
-      "updatedAt": "2026-11-28",
-      "pushedAt": "2026-11-29",
-      "pushedAtRaw": "2026-11-29T08:09:02Z"
     },
     {
       "name": "magpie-kilo-vercel",
