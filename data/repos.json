@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:59:18+08:00",
+  "generatedAt": "2026-12-04T01:57:16+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -107,7 +107,7 @@
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
       "stars": 80,
-      "forks": 28,
+      "forks": 29,
       "topics": [
         "dsh-providers-hub",
         "free-model",
@@ -257,6 +257,19 @@
       "pushedAtRaw": "2023-08-08T01:53:51Z"
     },
     {
+      "name": "wxreport",
+      "url": "https://github.com/zhuweiyou/wxreport",
+      "description": "微信群 24h 话题报告",
+      "language": "Go",
+      "stars": 2,
+      "forks": 0,
+      "topics": [],
+      "archived": false,
+      "updatedAt": "2026-12-03",
+      "pushedAt": "2026-11-28",
+      "pushedAtRaw": "2026-11-28T01:23:42Z"
+    },
+    {
       "name": "dsh-idea-git",
       "url": "https://github.com/zhuweiyou/dsh-idea-git",
       "description": "IDEA 风格的 Git 工具窗口，作为 DeepSeek Harness（DSH）插件运行",
@@ -314,19 +327,6 @@
       "updatedAt": "2026-11-30",
       "pushedAt": "2026-11-30",
       "pushedAtRaw": "2026-11-30T07:05:41Z"
-    },
-    {
-      "name": "wxreport",
-      "url": "https://github.com/zhuweiyou/wxreport",
-      "description": "微信群 24h 话题报告",
-      "language": "Go",
-      "stars": 1,
-      "forks": 0,
-      "topics": [],
-      "archived": false,
-      "updatedAt": "2026-11-27",
-      "pushedAt": "2026-11-28",
-      "pushedAtRaw": "2026-11-28T01:23:42Z"
     },
     {
       "name": "dsh-plugin-clawbot",
@@ -400,6 +400,22 @@
       "pushedAtRaw": "2026-11-19T07:05:04Z"
     },
     {
+      "name": "npp-acp",
+      "url": "https://github.com/zhuweiyou/npp-acp",
+      "description": "Notepad++ 的 ACP（Agent Client Protocol）聊天插件：在 Notepad++ 里打开一个右侧停靠面板，直接和 ACP agent 对话，让 agent 读写你正在编辑的代码",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "acp",
+        "notepad-plusplus-plugin"
+      ],
+      "archived": true,
+      "updatedAt": "2026-12-03",
+      "pushedAt": "2026-11-13",
+      "pushedAtRaw": "2026-11-13T08:21:11Z"
+    },
+    {
       "name": "ocproxy",
       "url": "https://github.com/zhuweiyou/ocproxy",
       "description": "ocproxy 是一个独立的 OpenCode 兼容网关：它把多个 Clash 订阅里的节点合并成一个节点池，做健康检查和 fill-first / round-robin 选路，然后把 OpenAI / Anthropic 请求交给 opencode2api 的网关实现处理。",
@@ -441,22 +457,6 @@
       "updatedAt": "2026-11-13",
       "pushedAt": "2026-11-15",
       "pushedAtRaw": "2026-11-15T15:30:18Z"
-    },
-    {
-      "name": "npp-acp",
-      "url": "https://github.com/zhuweiyou/npp-acp",
-      "description": "Notepad++ 的 ACP（Agent Client Protocol）聊天插件：在 Notepad++ 里打开一个右侧停靠面板，直接和 ACP agent 对话，让 agent 读写你正在编辑的代码",
-      "language": "Rust",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "acp",
-        "notepad-plusplus-plugin"
-      ],
-      "archived": false,
-      "updatedAt": "2026-11-13",
-      "pushedAt": "2026-11-13",
-      "pushedAtRaw": "2026-11-13T08:21:11Z"
     },
     {
       "name": "magpie-oc2api",

@@ -14,7 +14,6 @@
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/tinyjpg">tinyjpg</a></td><td style="white-space:normal">TinyJPG CLI</td><td style="white-space:nowrap">2026&#8209;11&#8209;26</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/memscan">memscan</a></td><td style="white-space:normal">通用进程内存搜索引擎 + 微信进程内存搜索 GUI</td><td style="white-space:nowrap">2026&#8209;11&#8209;15</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/decktrace">decktrace</a></td><td style="white-space:normal">通用斗地主记牌器</td><td style="white-space:nowrap">2026&#8209;11&#8209;13</td></tr>
-<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/npp-acp">npp&#8209;acp</a></td><td style="white-space:normal">Notepad++ 的 ACP（Agent Client Protocol）聊天插件：在 Notepad++ 里打开一个右侧停靠面板，直接和 ACP agent 对话，让 age…</td><td style="white-space:nowrap">2026&#8209;11&#8209;13</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/adb-qr">adb&#8209;qr</a></td><td style="white-space:normal">ADB 二维码配对和连接</td><td style="white-space:nowrap">2026&#8209;11&#8209;04</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/vite-plugin-minify">vite&#8209;plugin&#8209;minify</a></td><td style="white-space:normal">Minify html in production</td><td style="white-space:nowrap">2026&#8209;11&#8209;04</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/dsh-idea-git">dsh&#8209;idea&#8209;git</a></td><td style="white-space:normal">IDEA 风格的 Git 工具窗口，作为 DeepSeek Harness（DSH）插件运行</td><td style="white-space:nowrap">2026&#8209;11&#8209;02</td></tr>
@@ -27,8 +26,8 @@
 
 ## 🗄️ 归档项目
 
-共 20 个已归档项目，完整列表见 [GitHub 归档仓库](https://github.com/zhuweiyou?tab=repositories&q=&type=archived&language=&sort=)。
+共 21 个已归档项目，完整列表见 [GitHub 归档仓库](https://github.com/zhuweiyou?tab=repositories&q=&type=archived&language=&sort=)。
 <!-- REPOS:END -->
 
-以上数据自动更新时间：2026-12-03 10:59
+以上数据自动更新时间：2026-12-04 01:57
 
