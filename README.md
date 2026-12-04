@@ -6,11 +6,11 @@
 <tr><th style="white-space:nowrap">项目</th><th style="white-space:normal">简介</th><th style="white-space:nowrap">最后提交</th></tr>
 </thead>
 <tbody>
-<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/codearts2api">codearts2api</a></td><td style="white-space:normal">把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、q…</td><td style="white-space:nowrap">2026&#8209;12&#8209;03</td></tr>
+<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/wxreport">wxreport</a></td><td style="white-space:normal">微信群 24h 话题报告</td><td style="white-space:nowrap">2026&#8209;12&#8209;04</td></tr>
+<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/codearts2api">codearts2api</a></td><td style="white-space:normal">把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、q…</td><td style="white-space:nowrap">2026&#8209;12&#8209;04</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/ocproxy">ocproxy</a></td><td style="white-space:normal">ocproxy 是一个独立的 OpenCode 兼容网关：它把多个 Clash 订阅里的节点合并成一个节点池，做健康检查和 fill-first / round-robin 选路…</td><td style="white-space:nowrap">2026&#8209;12&#8209;02</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/wxmsg">wxmsg</a></td><td style="white-space:normal">微信 4.2.0.53 的消息收发库，提供桌面程序和 Rust 依赖两种使用方式</td><td style="white-space:nowrap">2026&#8209;11&#8209;30</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/dsh-commands">dsh&#8209;commands</a></td><td style="white-space:normal">面向 DSH 的文件系统斜杠命令发现插件</td><td style="white-space:nowrap">2026&#8209;11&#8209;28</td></tr>
-<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/wxreport">wxreport</a></td><td style="white-space:normal">微信群 24h 话题报告</td><td style="white-space:nowrap">2026&#8209;11&#8209;28</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/tinyjpg">tinyjpg</a></td><td style="white-space:normal">TinyJPG CLI</td><td style="white-space:nowrap">2026&#8209;11&#8209;26</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/memscan">memscan</a></td><td style="white-space:normal">通用进程内存搜索引擎 + 微信进程内存搜索 GUI</td><td style="white-space:nowrap">2026&#8209;11&#8209;15</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/decktrace">decktrace</a></td><td style="white-space:normal">通用斗地主记牌器</td><td style="white-space:nowrap">2026&#8209;11&#8209;13</td></tr>
@@ -29,5 +29,5 @@
 共 21 个已归档项目，完整列表见 [GitHub 归档仓库](https://github.com/zhuweiyou?tab=repositories&q=&type=archived&language=&sort=)。
 <!-- REPOS:END -->
 
-以上数据自动更新时间：2026-12-04 01:57
+以上数据自动更新时间：2026-12-05 07:03
 
