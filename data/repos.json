@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T12:52:33+08:00",
+  "generatedAt": "2026-12-09T09:44:32+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -55,7 +55,7 @@
       "url": "https://github.com/zhuweiyou/wxapkg",
       "description": "微信小程序一键解密和解包工具",
       "language": "Go",
-      "stars": 202,
+      "stars": 201,
       "forks": 45,
       "topics": [
         "miniprogram",
@@ -64,7 +64,7 @@
         "wxapkg"
       ],
       "archived": true,
-      "updatedAt": "2026-10-16",
+      "updatedAt": "2026-12-08",
       "pushedAt": "2026-02-08",
       "pushedAtRaw": "2026-02-08T01:55:49Z"
     },
@@ -106,7 +106,7 @@
       "url": "https://github.com/zhuweiyou/codearts2api",
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
-      "stars": 83,
+      "stars": 84,
       "forks": 31,
       "topics": [
         "dsh-providers-hub",
@@ -143,7 +143,7 @@
       "description": "Minify html in production",
       "language": "TypeScript",
       "stars": 55,
-      "forks": 4,
+      "forks": 5,
       "topics": [
         "minify",
         "minify-html",
@@ -152,8 +152,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-11-04",
-      "pushedAt": "2026-11-04",
-      "pushedAtRaw": "2026-11-04T01:18:59Z"
+      "pushedAt": "2026-12-09",
+      "pushedAtRaw": "2026-12-09T01:35:34Z"
     },
     {
       "name": "oc2api",
@@ -266,8 +266,8 @@
       "topics": [],
       "archived": false,
       "updatedAt": "2026-12-03",
-      "pushedAt": "2026-12-04",
-      "pushedAtRaw": "2026-12-04T11:11:56Z"
+      "pushedAt": "2026-12-08",
+      "pushedAtRaw": "2026-12-08T09:55:23Z"
     },
     {
       "name": "dsh-idea-git",
