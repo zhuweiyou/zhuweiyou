@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:09:41+08:00",
+  "generatedAt": "2026-12-11T15:58:24+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -115,8 +115,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-10",
-      "pushedAt": "2026-12-09",
-      "pushedAtRaw": "2026-12-09T11:02:24Z"
+      "pushedAt": "2026-12-10",
+      "pushedAtRaw": "2026-12-10T14:17:00Z"
     },
     {
       "name": "yiyan-api",
@@ -160,15 +160,15 @@
       "url": "https://github.com/zhuweiyou/oc2api",
       "description": "OpenCode 免费模型的 OpenAI 兼容代理，纯 Go 实现，支持 SSE 流式，可部署到 Vercel、Docker 或本地。",
       "language": "Go",
-      "stars": 37,
-      "forks": 66,
+      "stars": 38,
+      "forks": 65,
       "topics": [
         "openai",
         "opencode",
         "opencode-proxy"
       ],
       "archived": true,
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-12-10",
       "pushedAt": "2026-11-06",
       "pushedAtRaw": "2026-11-06T02:05:15Z"
     },
@@ -429,8 +429,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-02",
-      "pushedAt": "2026-12-02",
-      "pushedAtRaw": "2026-12-02T02:32:22Z"
+      "pushedAt": "2026-12-10",
+      "pushedAtRaw": "2026-12-10T09:08:06Z"
     },
     {
       "name": "dsh-commands",
