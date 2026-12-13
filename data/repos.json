@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:05:21+08:00",
+  "generatedAt": "2026-12-13T14:18:02+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -39,14 +39,14 @@
       "url": "https://github.com/zhuweiyou/chatgpt-api",
       "description": "封装 OpenAI 网页版最新 ChatGPT 接口, 不需要使用 API Key, 完全免费",
       "language": "JavaScript",
-      "stars": 363,
+      "stars": 362,
       "forks": 94,
       "topics": [
         "chatgpt",
         "chatgpt-api"
       ],
       "archived": true,
-      "updatedAt": "2026-11-12",
+      "updatedAt": "2026-12-12",
       "pushedAt": "2023-05-27",
       "pushedAtRaw": "2023-05-27T02:57:08Z"
     },
@@ -115,8 +115,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-12",
-      "pushedAt": "2026-12-11",
-      "pushedAtRaw": "2026-12-11T14:52:25Z"
+      "pushedAt": "2026-12-12",
+      "pushedAtRaw": "2026-12-12T14:40:44Z"
     },
     {
       "name": "yiyan-api",
@@ -358,8 +358,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-12",
-      "pushedAtRaw": "2026-12-12T05:10:37Z"
+      "pushedAt": "2026-12-13",
+      "pushedAtRaw": "2026-12-13T03:45:25Z"
     },
     {
       "name": "dsh-qq2006",
