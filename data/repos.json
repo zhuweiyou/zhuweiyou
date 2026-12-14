@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:18:02+08:00",
+  "generatedAt": "2026-12-14T14:12:55+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -14,7 +14,7 @@
       "description": "微信小游戏辅助合集（加减大师、包你懂我、大家来找茬腾讯版、头脑王者、好友画我、悦动音符、我最在行、星途WeGoing、猜画小歌、知乎答题王、腾讯中国象棋、跳一跳、题多多黄金版）",
       "language": "JavaScript",
       "stars": 1391,
-      "forks": 388,
+      "forks": 387,
       "topics": [
         "anyproxy",
         "charles",
@@ -106,7 +106,7 @@
       "url": "https://github.com/zhuweiyou/codearts2api",
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
-      "stars": 87,
+      "stars": 88,
       "forks": 31,
       "topics": [
         "dsh-providers-hub",
@@ -114,9 +114,9 @@
         "openai-gateway"
       ],
       "archived": false,
-      "updatedAt": "2026-12-12",
-      "pushedAt": "2026-12-12",
-      "pushedAtRaw": "2026-12-12T14:40:44Z"
+      "updatedAt": "2026-12-13",
+      "pushedAt": "2026-12-14",
+      "pushedAtRaw": "2026-12-14T05:58:23Z"
     },
     {
       "name": "yiyan-api",
@@ -266,8 +266,8 @@
       "topics": [],
       "archived": false,
       "updatedAt": "2026-12-03",
-      "pushedAt": "2026-12-08",
-      "pushedAtRaw": "2026-12-08T09:55:23Z"
+      "pushedAt": "2026-12-13",
+      "pushedAtRaw": "2026-12-13T09:56:39Z"
     },
     {
       "name": "dsh-idea-git",
@@ -358,8 +358,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-13",
-      "pushedAtRaw": "2026-12-13T03:45:25Z"
+      "pushedAt": "2026-12-14",
+      "pushedAtRaw": "2026-12-14T01:21:42Z"
     },
     {
       "name": "dsh-qq2006",
@@ -443,8 +443,8 @@
       "topics": [],
       "archived": false,
       "updatedAt": "2026-11-28",
-      "pushedAt": "2026-11-28",
-      "pushedAtRaw": "2026-11-28T02:17:34Z"
+      "pushedAt": "2026-12-13",
+      "pushedAtRaw": "2026-12-13T07:52:41Z"
     },
     {
       "name": "memscan",
