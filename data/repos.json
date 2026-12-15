@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T14:12:55+08:00",
+  "generatedAt": "2026-12-15T20:30:55+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
     "bio": "Developer",
     "followers": 295,
-    "publicRepos": 41
+    "publicRepos": 42
   },
   "repos": [
     {
@@ -116,7 +116,7 @@
       "archived": false,
       "updatedAt": "2026-12-13",
       "pushedAt": "2026-12-14",
-      "pushedAtRaw": "2026-12-14T05:58:23Z"
+      "pushedAtRaw": "2026-12-14T07:30:38Z"
     },
     {
       "name": "yiyan-api",
@@ -142,7 +142,7 @@
       "url": "https://github.com/zhuweiyou/vite-plugin-minify",
       "description": "Minify html in production",
       "language": "TypeScript",
-      "stars": 55,
+      "stars": 56,
       "forks": 5,
       "topics": [
         "minify",
@@ -151,7 +151,7 @@
         "vite-plugin-minify"
       ],
       "archived": false,
-      "updatedAt": "2026-11-04",
+      "updatedAt": "2026-12-15",
       "pushedAt": "2026-12-09",
       "pushedAtRaw": "2026-12-09T01:35:34Z"
     },
@@ -285,6 +285,22 @@
       "pushedAtRaw": "2026-11-02T01:34:01Z"
     },
     {
+      "name": "magpie-marvis",
+      "url": "https://github.com/zhuweiyou/magpie-marvis",
+      "description": "腾讯 Marvis · magpie 供应商插件",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "topics": [
+        "magpie-plugin",
+        "marvis"
+      ],
+      "archived": false,
+      "updatedAt": "2026-12-15",
+      "pushedAt": "2026-12-15",
+      "pushedAtRaw": "2026-12-15T12:16:49Z"
+    },
+    {
       "name": "dsh-holdem",
       "url": "https://github.com/zhuweiyou/dsh-holdem",
       "description": "DSH 多人联网德州扑克插件",
@@ -359,7 +375,7 @@
       "archived": false,
       "updatedAt": "2026-12-11",
       "pushedAt": "2026-12-14",
-      "pushedAtRaw": "2026-12-14T01:21:42Z"
+      "pushedAtRaw": "2026-12-14T09:13:37Z"
     },
     {
       "name": "dsh-qq2006",
