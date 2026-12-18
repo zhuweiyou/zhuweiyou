@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T04:24:00+08:00",
+  "generatedAt": "2026-12-19T04:24:25+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -106,17 +106,17 @@
       "url": "https://github.com/zhuweiyou/codearts2api",
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
-      "stars": 90,
-      "forks": 31,
+      "stars": 91,
+      "forks": 34,
       "topics": [
         "dsh-providers-hub",
         "free-model",
         "openai-gateway"
       ],
       "archived": false,
-      "updatedAt": "2026-12-17",
-      "pushedAt": "2026-12-17",
-      "pushedAtRaw": "2026-12-17T05:39:36Z"
+      "updatedAt": "2026-12-18",
+      "pushedAt": "2026-12-18",
+      "pushedAtRaw": "2026-12-18T05:02:13Z"
     },
     {
       "name": "yiyan-api",
@@ -216,6 +216,21 @@
       "pushedAtRaw": "2026-02-08T02:19:39Z"
     },
     {
+      "name": "magpie-marvis",
+      "url": "https://github.com/zhuweiyou/magpie-marvis",
+      "description": "腾讯 Marvis · magpie 供应商插件",
+      "language": "JavaScript",
+      "stars": 4,
+      "forks": 0,
+      "topics": [
+        "marvis"
+      ],
+      "archived": false,
+      "updatedAt": "2026-12-18",
+      "pushedAt": "2026-12-18",
+      "pushedAtRaw": "2026-12-18T08:22:59Z"
+    },
+    {
       "name": "weixinbot",
       "url": "https://github.com/zhuweiyou/weixinbot",
       "description": "基于微信 iLink Bot API 的最小 Node.js 示例。",
@@ -242,21 +257,6 @@
       "pushedAtRaw": "2026-11-13T13:35:24Z"
     },
     {
-      "name": "magpie-marvis",
-      "url": "https://github.com/zhuweiyou/magpie-marvis",
-      "description": "腾讯 Marvis · magpie 供应商插件",
-      "language": "JavaScript",
-      "stars": 2,
-      "forks": 0,
-      "topics": [
-        "marvis"
-      ],
-      "archived": false,
-      "updatedAt": "2026-12-16",
-      "pushedAt": "2026-12-16",
-      "pushedAtRaw": "2026-12-16T11:31:07Z"
-    },
-    {
       "name": "e-call-go-dll",
       "url": "https://github.com/zhuweiyou/e-call-go-dll",
       "description": "易语言调用 GoLang 编译的 DLL 示例",
@@ -281,8 +281,8 @@
       "topics": [],
       "archived": false,
       "updatedAt": "2026-12-03",
-      "pushedAt": "2026-12-17",
-      "pushedAtRaw": "2026-12-17T12:59:37Z"
+      "pushedAt": "2026-12-18",
+      "pushedAtRaw": "2026-12-18T12:43:02Z"
     },
     {
       "name": "dsh-idea-git",
