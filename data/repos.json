@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-19T04:24:25+08:00",
+  "generatedAt": "2026-12-20T03:37:25+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
     "bio": "Developer",
-    "followers": 295,
+    "followers": 296,
     "publicRepos": 42
   },
   "repos": [
@@ -106,7 +106,7 @@
       "url": "https://github.com/zhuweiyou/codearts2api",
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
-      "stars": 91,
+      "stars": 92,
       "forks": 34,
       "topics": [
         "dsh-providers-hub",
@@ -114,9 +114,9 @@
         "openai-gateway"
       ],
       "archived": false,
-      "updatedAt": "2026-12-18",
-      "pushedAt": "2026-12-18",
-      "pushedAtRaw": "2026-12-18T05:02:13Z"
+      "updatedAt": "2026-12-19",
+      "pushedAt": "2026-12-19",
+      "pushedAtRaw": "2026-12-19T09:54:16Z"
     },
     {
       "name": "yiyan-api",
@@ -203,6 +203,22 @@
       "pushedAtRaw": "2023-06-21T07:05:47Z"
     },
     {
+      "name": "magpie-marvis",
+      "url": "https://github.com/zhuweiyou/magpie-marvis",
+      "description": "腾讯 Marvis · magpie 供应商插件",
+      "language": "JavaScript",
+      "stars": 6,
+      "forks": 0,
+      "topics": [
+        "magpie-plugin",
+        "marvis"
+      ],
+      "archived": false,
+      "updatedAt": "2026-12-19",
+      "pushedAt": "2026-12-19",
+      "pushedAtRaw": "2026-12-19T08:41:47Z"
+    },
+    {
       "name": "intelephense-cracker",
       "url": "https://github.com/zhuweiyou/intelephense-cracker",
       "description": "Intelephense 激活工具",
@@ -214,21 +230,6 @@
       "updatedAt": "2026-12-03",
       "pushedAt": "2026-02-08",
       "pushedAtRaw": "2026-02-08T02:19:39Z"
-    },
-    {
-      "name": "magpie-marvis",
-      "url": "https://github.com/zhuweiyou/magpie-marvis",
-      "description": "腾讯 Marvis · magpie 供应商插件",
-      "language": "JavaScript",
-      "stars": 4,
-      "forks": 0,
-      "topics": [
-        "marvis"
-      ],
-      "archived": false,
-      "updatedAt": "2026-12-18",
-      "pushedAt": "2026-12-18",
-      "pushedAtRaw": "2026-12-18T08:22:59Z"
     },
     {
       "name": "weixinbot",
@@ -255,6 +256,21 @@
       "updatedAt": "2026-12-01",
       "pushedAt": "2026-11-13",
       "pushedAtRaw": "2026-11-13T13:35:24Z"
+    },
+    {
+      "name": "dsh-idea-git",
+      "url": "https://github.com/zhuweiyou/dsh-idea-git",
+      "description": "IDEA 风格的 Git 工具窗口，作为 DeepSeek Harness（DSH）插件运行",
+      "language": "TypeScript",
+      "stars": 2,
+      "forks": 0,
+      "topics": [
+        "dsh-plugin"
+      ],
+      "archived": true,
+      "updatedAt": "2026-12-19",
+      "pushedAt": "2026-11-02",
+      "pushedAtRaw": "2026-11-02T01:34:01Z"
     },
     {
       "name": "e-call-go-dll",
@@ -285,19 +301,22 @@
       "pushedAtRaw": "2026-12-18T12:43:02Z"
     },
     {
-      "name": "dsh-idea-git",
-      "url": "https://github.com/zhuweiyou/dsh-idea-git",
-      "description": "IDEA 风格的 Git 工具窗口，作为 DeepSeek Harness（DSH）插件运行",
-      "language": "TypeScript",
-      "stars": 2,
-      "forks": 0,
+      "name": "freellm",
+      "url": "https://github.com/zhuweiyou/freellm",
+      "description": "把 Clash 订阅变成一个 OpenAI / Anthropic 兼容的免费模型 API",
+      "language": "Go",
+      "stars": 1,
+      "forks": 1,
       "topics": [
-        "dsh-plugin"
+        "kilo",
+        "magpie-plugin",
+        "openai-proxy",
+        "opencode"
       ],
       "archived": false,
-      "updatedAt": "2026-11-07",
-      "pushedAt": "2026-11-02",
-      "pushedAtRaw": "2026-11-02T01:34:01Z"
+      "updatedAt": "2026-12-19",
+      "pushedAt": "2026-12-19",
+      "pushedAtRaw": "2026-12-19T06:39:20Z"
     },
     {
       "name": "dsh-holdem",
@@ -359,22 +378,17 @@
       "pushedAtRaw": "2026-10-18T04:35:11Z"
     },
     {
-      "name": "freellm",
-      "url": "https://github.com/zhuweiyou/freellm",
-      "description": "把 Clash 订阅变成一个 OpenAI / Anthropic 兼容的免费模型 API",
-      "language": "Go",
+      "name": "phonecard",
+      "url": "https://github.com/zhuweiyou/phonecard",
+      "description": "手机桌面卡片",
+      "language": "Java",
       "stars": 0,
       "forks": 0,
-      "topics": [
-        "kilo",
-        "magpie-plugin",
-        "openai-proxy",
-        "opencode"
-      ],
-      "archived": false,
-      "updatedAt": "2026-12-11",
-      "pushedAt": "2026-12-14",
-      "pushedAtRaw": "2026-12-14T09:13:37Z"
+      "topics": [],
+      "archived": true,
+      "updatedAt": "2026-12-19",
+      "pushedAt": "2026-11-01",
+      "pushedAtRaw": "2026-11-01T06:32:10Z"
     },
     {
       "name": "dsh-qq2006",
@@ -502,19 +516,6 @@
       "updatedAt": "2026-11-04",
       "pushedAt": "2026-11-04",
       "pushedAtRaw": "2026-11-04T05:58:54Z"
-    },
-    {
-      "name": "phonecard",
-      "url": "https://github.com/zhuweiyou/phonecard",
-      "description": "手机桌面卡片",
-      "language": "Java",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "archived": false,
-      "updatedAt": "2026-11-01",
-      "pushedAt": "2026-11-01",
-      "pushedAtRaw": "2026-11-01T06:32:10Z"
     },
     {
       "name": "dsh-web-fetch-fix",
