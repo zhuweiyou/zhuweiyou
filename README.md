@@ -6,7 +6,7 @@
 <tr><th style="white-space:nowrap">项目</th><th style="white-space:normal">简介</th><th style="white-space:nowrap">最后提交</th></tr>
 </thead>
 <tbody>
-<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/codearts2api">codearts2api</a></td><td style="white-space:normal">把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、q…</td><td style="white-space:nowrap">2026&#8209;12&#8209;19</td></tr>
+<tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/codearts2api">codearts2api</a></td><td style="white-space:normal">把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、q…</td><td style="white-space:nowrap">2026&#8209;12&#8209;20</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/magpie-marvis">magpie&#8209;marvis</a></td><td style="white-space:normal">腾讯 Marvis · magpie 供应商插件</td><td style="white-space:nowrap">2026&#8209;12&#8209;19</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/freellm">freellm</a></td><td style="white-space:normal">把 Clash 订阅变成一个 OpenAI / Anthropic 兼容的免费模型 API</td><td style="white-space:nowrap">2026&#8209;12&#8209;19</td></tr>
 <tr><td style="white-space:nowrap"><a href="https://github.com/zhuweiyou/wxreport">wxreport</a></td><td style="white-space:normal">微信群 24h 话题报告</td><td style="white-space:nowrap">2026&#8209;12&#8209;18</td></tr>
@@ -28,5 +28,5 @@
 共 23 个已归档项目，完整列表见 [GitHub 归档仓库](https://github.com/zhuweiyou?tab=repositories&q=&type=archived&language=&sort=)。
 <!-- REPOS:END -->
 
-以上数据自动更新时间：2026-12-20 03:37
+以上数据自动更新时间：2026-12-21 03:51
 
