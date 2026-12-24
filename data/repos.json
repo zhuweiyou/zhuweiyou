@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-24T05:08:43+08:00",
+  "generatedAt": "2026-12-25T05:09:53+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
     "bio": "Developer",
-    "followers": 297,
+    "followers": 298,
     "publicRepos": 43
   },
   "repos": [
@@ -13,7 +13,7 @@
       "url": "https://github.com/zhuweiyou/weixin-game-helper",
       "description": "微信小游戏辅助合集（加减大师、包你懂我、大家来找茬腾讯版、头脑王者、好友画我、悦动音符、我最在行、星途WeGoing、猜画小歌、知乎答题王、腾讯中国象棋、跳一跳、题多多黄金版）",
       "language": "JavaScript",
-      "stars": 1390,
+      "stars": 1389,
       "forks": 387,
       "topics": [
         "anyproxy",
@@ -30,7 +30,7 @@
         "weixin"
       ],
       "archived": true,
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-24",
       "pushedAt": "2023-06-21",
       "pushedAtRaw": "2023-06-21T07:07:46Z"
     },
@@ -39,14 +39,14 @@
       "url": "https://github.com/zhuweiyou/chatgpt-api",
       "description": "封装 OpenAI 网页版最新 ChatGPT 接口, 不需要使用 API Key, 完全免费",
       "language": "JavaScript",
-      "stars": 361,
+      "stars": 362,
       "forks": 94,
       "topics": [
         "chatgpt",
         "chatgpt-api"
       ],
       "archived": true,
-      "updatedAt": "2026-12-17",
+      "updatedAt": "2026-12-25",
       "pushedAt": "2023-05-27",
       "pushedAtRaw": "2023-05-27T02:57:08Z"
     },
@@ -55,7 +55,7 @@
       "url": "https://github.com/zhuweiyou/wxapkg",
       "description": "微信小程序一键解密和解包工具",
       "language": "Go",
-      "stars": 201,
+      "stars": 202,
       "forks": 45,
       "topics": [
         "miniprogram",
@@ -64,7 +64,7 @@
         "wxapkg"
       ],
       "archived": true,
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-24",
       "pushedAt": "2026-02-08",
       "pushedAtRaw": "2026-02-08T01:55:49Z"
     },
@@ -107,7 +107,7 @@
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
       "stars": 94,
-      "forks": 33,
+      "forks": 32,
       "topics": [
         "dsh-providers-hub",
         "free-model",
@@ -115,8 +115,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-23",
-      "pushedAt": "2026-12-23",
-      "pushedAtRaw": "2026-12-23T05:50:06Z"
+      "pushedAt": "2026-12-24",
+      "pushedAtRaw": "2026-12-24T05:52:51Z"
     },
     {
       "name": "yiyan-api",
@@ -207,16 +207,16 @@
       "url": "https://github.com/zhuweiyou/magpie-marvis",
       "description": "腾讯 Marvis · magpie 供应商插件",
       "language": "JavaScript",
-      "stars": 8,
-      "forks": 0,
+      "stars": 10,
+      "forks": 1,
       "topics": [
         "magpie-plugin",
         "marvis"
       ],
       "archived": false,
-      "updatedAt": "2026-12-23",
-      "pushedAt": "2026-12-23",
-      "pushedAtRaw": "2026-12-23T02:34:42Z"
+      "updatedAt": "2026-12-24",
+      "pushedAt": "2026-12-24",
+      "pushedAtRaw": "2026-12-24T08:56:34Z"
     },
     {
       "name": "intelephense-cracker",
@@ -297,13 +297,13 @@
       "topics": [],
       "archived": false,
       "updatedAt": "2026-12-03",
-      "pushedAt": "2026-12-18",
-      "pushedAtRaw": "2026-12-18T12:43:02Z"
+      "pushedAt": "2026-12-24",
+      "pushedAtRaw": "2026-12-24T13:20:41Z"
     },
     {
       "name": "freellm",
       "url": "https://github.com/zhuweiyou/freellm",
-      "description": "把 Clash 订阅变成一个 OpenAI / Anthropic 兼容的免费模型 API",
+      "description": "把订阅（Clash YAML、Surge、Quantumult X、sing-box JSON、ssd://、base64 或明文 URI 列表、纯文本节点）变成一个 OpenAI / Anthropic 兼容的免费模型 API。",
       "language": "Go",
       "stars": 1,
       "forks": 1,
@@ -314,9 +314,9 @@
         "opencode"
       ],
       "archived": false,
-      "updatedAt": "2026-12-19",
-      "pushedAt": "2026-12-19",
-      "pushedAtRaw": "2026-12-19T06:39:20Z"
+      "updatedAt": "2026-12-24",
+      "pushedAt": "2026-12-24",
+      "pushedAtRaw": "2026-12-24T13:11:22Z"
     },
     {
       "name": "dsh-holdem",
