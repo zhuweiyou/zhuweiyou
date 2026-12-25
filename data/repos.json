@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:09:53+08:00",
+  "generatedAt": "2026-12-26T05:11:10+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -106,7 +106,7 @@
       "url": "https://github.com/zhuweiyou/codearts2api",
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
-      "stars": 94,
+      "stars": 95,
       "forks": 32,
       "topics": [
         "dsh-providers-hub",
@@ -114,9 +114,9 @@
         "openai-gateway"
       ],
       "archived": false,
-      "updatedAt": "2026-12-23",
-      "pushedAt": "2026-12-24",
-      "pushedAtRaw": "2026-12-24T05:52:51Z"
+      "updatedAt": "2026-12-25",
+      "pushedAt": "2026-12-25",
+      "pushedAtRaw": "2026-12-25T05:43:53Z"
     },
     {
       "name": "yiyan-api",
@@ -186,6 +186,22 @@
       "pushedAtRaw": "2026-07-02T01:18:20Z"
     },
     {
+      "name": "magpie-marvis",
+      "url": "https://github.com/zhuweiyou/magpie-marvis",
+      "description": "腾讯 Marvis · magpie 供应商插件",
+      "language": "JavaScript",
+      "stars": 11,
+      "forks": 2,
+      "topics": [
+        "magpie-plugin",
+        "marvis"
+      ],
+      "archived": false,
+      "updatedAt": "2026-12-25",
+      "pushedAt": "2026-12-26",
+      "pushedAtRaw": "2026-12-25T16:41:37Z"
+    },
+    {
       "name": "weixin-game-helper-search",
       "url": "https://github.com/zhuweiyou/weixin-game-helper-search",
       "description": "基于搜索引擎的问答匹配度查询",
@@ -201,22 +217,6 @@
       "updatedAt": "2023-09-12",
       "pushedAt": "2023-06-21",
       "pushedAtRaw": "2023-06-21T07:05:47Z"
-    },
-    {
-      "name": "magpie-marvis",
-      "url": "https://github.com/zhuweiyou/magpie-marvis",
-      "description": "腾讯 Marvis · magpie 供应商插件",
-      "language": "JavaScript",
-      "stars": 10,
-      "forks": 1,
-      "topics": [
-        "magpie-plugin",
-        "marvis"
-      ],
-      "archived": false,
-      "updatedAt": "2026-12-24",
-      "pushedAt": "2026-12-24",
-      "pushedAtRaw": "2026-12-24T08:56:34Z"
     },
     {
       "name": "intelephense-cracker",
@@ -297,8 +297,8 @@
       "topics": [],
       "archived": false,
       "updatedAt": "2026-12-03",
-      "pushedAt": "2026-12-24",
-      "pushedAtRaw": "2026-12-24T13:20:41Z"
+      "pushedAt": "2026-12-26",
+      "pushedAtRaw": "2026-12-25T16:43:12Z"
     },
     {
       "name": "freellm",
@@ -315,8 +315,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-24",
-      "pushedAt": "2026-12-24",
-      "pushedAtRaw": "2026-12-24T13:11:22Z"
+      "pushedAt": "2026-12-25",
+      "pushedAtRaw": "2026-12-25T02:12:42Z"
     },
     {
       "name": "dsh-holdem",
