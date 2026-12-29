@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-28T04:28:45+08:00",
+  "generatedAt": "2026-12-29T08:33:16+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
     "bio": "Developer",
-    "followers": 300,
+    "followers": 301,
     "publicRepos": 43
   },
   "repos": [
@@ -107,7 +107,7 @@
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
       "stars": 97,
-      "forks": 33,
+      "forks": 34,
       "topics": [
         "dsh-providers-hub",
         "free-model",
@@ -115,8 +115,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-26",
-      "pushedAt": "2026-12-27",
-      "pushedAtRaw": "2026-12-27T05:30:12Z"
+      "pushedAt": "2026-12-28",
+      "pushedAtRaw": "2026-12-28T05:58:56Z"
     },
     {
       "name": "yiyan-api",
@@ -190,16 +190,16 @@
       "url": "https://github.com/zhuweiyou/magpie-marvis",
       "description": "腾讯 Marvis · magpie 供应商插件",
       "language": "JavaScript",
-      "stars": 12,
+      "stars": 13,
       "forks": 2,
       "topics": [
         "magpie-plugin",
         "marvis"
       ],
       "archived": false,
-      "updatedAt": "2026-12-27",
-      "pushedAt": "2026-12-26",
-      "pushedAtRaw": "2026-12-26T09:15:37Z"
+      "updatedAt": "2026-12-28",
+      "pushedAt": "2026-12-28",
+      "pushedAtRaw": "2026-12-28T15:41:50Z"
     },
     {
       "name": "weixin-game-helper-search",
