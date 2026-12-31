@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T05:54:21+08:00",
+  "generatedAt": "2027-01-01T05:45:48+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -190,16 +190,16 @@
       "url": "https://github.com/zhuweiyou/magpie-marvis",
       "description": "腾讯 Marvis · magpie 供应商插件",
       "language": "JavaScript",
-      "stars": 20,
-      "forks": 4,
+      "stars": 21,
+      "forks": 5,
       "topics": [
         "magpie-plugin",
         "marvis"
       ],
       "archived": false,
-      "updatedAt": "2026-12-30",
-      "pushedAt": "2026-12-30",
-      "pushedAtRaw": "2026-12-30T15:37:29Z"
+      "updatedAt": "2026-12-31",
+      "pushedAt": "2026-12-31",
+      "pushedAtRaw": "2026-12-31T15:21:02Z"
     },
     {
       "name": "weixin-game-helper-search",
