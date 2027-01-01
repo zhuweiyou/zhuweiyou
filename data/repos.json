@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T05:45:48+08:00",
+  "generatedAt": "2027-01-02T06:01:29+08:00",
   "user": {
     "login": "zhuweiyou",
     "name": null,
@@ -107,7 +107,7 @@
       "description": "把十几种 AI 账号或订阅统一汇聚成 OpenAI 兼容接口，支持多账号池、额度管理、自动选号和失败切换，可自建、可容器部署。（workbuddy、codearts、trae、qoder、cline、opencode、minimax、gemini、智谱 AutoClaw、ModelScope、阿里 Accio 等）",
       "language": "TypeScript",
       "stars": 97,
-      "forks": 34,
+      "forks": 35,
       "topics": [
         "dsh-providers-hub",
         "free-model",
@@ -142,7 +142,7 @@
       "url": "https://github.com/zhuweiyou/vite-plugin-minify",
       "description": "Minify html in production",
       "language": "TypeScript",
-      "stars": 57,
+      "stars": 58,
       "forks": 5,
       "topics": [
         "minify",
@@ -151,7 +151,7 @@
         "vite-plugin-minify"
       ],
       "archived": false,
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2027-01-02",
       "pushedAt": "2026-12-09",
       "pushedAtRaw": "2026-12-09T01:35:34Z"
     },
@@ -173,6 +173,22 @@
       "pushedAtRaw": "2026-11-06T02:05:15Z"
     },
     {
+      "name": "magpie-marvis",
+      "url": "https://github.com/zhuweiyou/magpie-marvis",
+      "description": "腾讯 Marvis · magpie 供应商插件",
+      "language": "JavaScript",
+      "stars": 25,
+      "forks": 8,
+      "topics": [
+        "magpie-plugin",
+        "marvis"
+      ],
+      "archived": false,
+      "updatedAt": "2027-01-01",
+      "pushedAt": "2027-01-01",
+      "pushedAtRaw": "2027-01-01T11:11:42Z"
+    },
+    {
       "name": "vite-plugin-mp",
       "url": "https://github.com/zhuweiyou/vite-plugin-mp",
       "description": "Configure multi-pages applications and code splitting",
@@ -184,22 +200,6 @@
       "updatedAt": "2026-10-15",
       "pushedAt": "2026-07-02",
       "pushedAtRaw": "2026-07-02T01:18:20Z"
-    },
-    {
-      "name": "magpie-marvis",
-      "url": "https://github.com/zhuweiyou/magpie-marvis",
-      "description": "腾讯 Marvis · magpie 供应商插件",
-      "language": "JavaScript",
-      "stars": 21,
-      "forks": 5,
-      "topics": [
-        "magpie-plugin",
-        "marvis"
-      ],
-      "archived": false,
-      "updatedAt": "2026-12-31",
-      "pushedAt": "2026-12-31",
-      "pushedAtRaw": "2026-12-31T15:21:02Z"
     },
     {
       "name": "weixin-game-helper-search",
@@ -331,8 +331,8 @@
       ],
       "archived": false,
       "updatedAt": "2026-12-24",
-      "pushedAt": "2026-12-25",
-      "pushedAtRaw": "2026-12-25T02:12:42Z"
+      "pushedAt": "2027-01-01",
+      "pushedAtRaw": "2027-01-01T03:54:50Z"
     },
     {
       "name": "dsh-holdem",
